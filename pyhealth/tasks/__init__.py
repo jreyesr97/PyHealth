@@ -30,6 +30,9 @@ from .isic2019_classification import (
     ISIC2019Classification as ISIC2019Classification,
 )
 from .chestxray14_multilabel_classification import ChestXray14MultilabelClassification
+from .mimic_cxr_study_classification import (
+    MIMICCXRStudyClassification as MIMICCXRStudyClassification,
+)
 from .ham10000_classification import (
     HAM10000Classification as HAM10000Classification,
 )
@@ -157,6 +160,7 @@ from .lab_nowcasting import (
     LabNowcastingMIMIC4 as LabNowcastingMIMIC4,
     lab_flag as lab_flag,
 )
+from .lab_event_time_mimic3 import LabEventTimeMIMIC3 as LabEventTimeMIMIC3
 from .lndb_classification import (
     LNDbFindingClassification as LNDbFindingClassification,
 )
@@ -200,6 +204,10 @@ from .next_visit_diagnosis_prediction import (
     NextVisitDiagnosisPredictionMIMIC4 as NextVisitDiagnosisPredictionMIMIC4,
 )
 from .medical_transcriptions_classification import MedicalTranscriptionsClassification
+from .sleepqa_extractive_qa import (
+    SleepQAExtractiveQA as SleepQAExtractiveQA,
+    evaluate_extractive_qa as evaluate_extractive_qa,
+)
 from .mortality_prediction import (
     MortalityPredictionEICU,
     MortalityPredictionEICU2,
@@ -316,6 +324,9 @@ from .dementia_classification_ahepa import (
 from .soz_localization_hup import (
     SOZLocalizationHUP as SOZLocalizationHUP,
 )
+from .sleep_staging_dreamt import (
+    SleepStagingDREAMT as SleepStagingDREAMT
+)
 from .eegbci import (
     EEGBCIPatternDiscovery as EEGBCIPatternDiscovery,
     EEGMotorImageryEEGBCI as EEGMotorImageryEEGBCI,
@@ -368,6 +379,10 @@ from .yaib_eicu import (
     YAIBMortalityEICU as YAIBMortalityEICU,
     YAIBSepsisEICU as YAIBSepsisEICU,
 )
+
+from .tpc_eicu import TPCLengthOfStayEICU as TPCLengthOfStayEICU
+from .tpc_day_one import TPCDayOne as TPCDayOne
+
 from .tcga_survival_prediction import TCGASurvivalPrediction as TCGASurvivalPrediction
 from .query_focused_ehr import QueryFocusedEHRTask as QueryFocusedEHRTask
 from .vasopressor_onset_mimic3 import VasopressorOnsetMIMIC3 as VasopressorOnsetMIMIC3
